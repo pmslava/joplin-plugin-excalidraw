@@ -1,3 +1,6 @@
 dist/
 node_modules/
 publish/
+
+# Internal research notes: kept on disk, not published
+docs/research/
