@@ -1,5 +1,9 @@
 # Joplin changelog
 
+## 3.0.4
+
+- Fixed the missing Excalidraw toolbar icon in the Rich Text editor
+
 ## 3.0.3
 
 - "Copy Excalidraw drawing as image" no longer kills the plugin when the drawing is larger than
